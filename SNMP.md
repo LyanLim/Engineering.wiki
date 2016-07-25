@@ -9,7 +9,7 @@ Get Bytes OUT: .1.3.6.1.2.1.2.2.1.16
 Get Bytes OUT for NIC 4: .1.3.6.1.2.1.2.2.1.16.4
 
 ###CPU Statistics###
-Load
+Load****
 1 minute Load: .1.3.6.1.4.1.2021.10.1.3.1
 5 minute Load: .1.3.6.1.4.1.2021.10.1.3.2
 15 minute Load: .1.3.6.1.4.1.2021.10.1.3.3
