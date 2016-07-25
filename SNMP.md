@@ -2,11 +2,11 @@
 (참고 사이트 : http://www.net-snmp.org/docs/mibs/host.html)
 
 ###Network Interface Statistics###
-+List NIC names: .1.3.6.1.2.1.2.2.1.2
-+Get Bytes IN: .1.3.6.1.2.1.2.2.1.10
-+Get Bytes IN for NIC 4: .1.3.6.1.2.1.2.2.1.10.4
-+Get Bytes OUT: .1.3.6.1.2.1.2.2.1.16
-+Get Bytes OUT for NIC 4: .1.3.6.1.2.1.2.2.1.16.4
+List NIC names: .1.3.6.1.2.1.2.2.1.2
+Get Bytes IN: .1.3.6.1.2.1.2.2.1.10
+Get Bytes IN for NIC 4: .1.3.6.1.2.1.2.2.1.10.4
+Get Bytes OUT: .1.3.6.1.2.1.2.2.1.16
+Get Bytes OUT for NIC 4: .1.3.6.1.2.1.2.2.1.16.4
 
 ###CPU Statistics###
 Load
