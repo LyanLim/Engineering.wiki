@@ -28,7 +28,7 @@ CPU times
 ```
 ### Memory Statistics
 ```
-*Total Swap Size: .1.3.6.1.4.1.2021.4.3.0
+* Total Swap Size: .1.3.6.1.4.1.2021.4.3.0
 * Available Swap Space: .1.3.6.1.4.1.2021.4.4.0
 * Total RAM in machine: .1.3.6.1.4.1.2021.4.5.0
 * Total RAM used: .1.3.6.1.4.1.2021.4.6.0
@@ -38,22 +38,23 @@ CPU times
 * Total Cached Memory: .1.3.6.1.4.1.2021.4.15.0
 ```
 ### Disk Statistics
-Add the following line to snmpd.conf and restart:
-includeAllDisks 10% for all partitions and disks
-#### Disk OID's
-* Path where the disk is mounted: .1.3.6.1.4.1.2021.9.1.2.1
-* Path of the device for the partition: .1.3.6.1.4.1.2021.9.1.3.1
-* Total size of the disk/partion (kBytes): .1.3.6.1.4.1.2021.9.1.6.1
-* Available space on the disk: .1.3.6.1.4.1.2021.9.1.7.1
-* Used space on the disk: .1.3.6.1.4.1.2021.9.1.8.1
-* Percentage of space used on disk: .1.3.6.1.4.1.2021.9.1.9.1
-* Percentage of inodes used on disk: .1.3.6.1.4.1.2021.9.1.10.1
 
-System Uptime: .1.3.6.1.2.1.1.3.0
-Example Use:
+>Add the following line to snmpd.conf and restart:
+>includeAllDisks 10% for all partitions and disks
+>#### Disk OID's
+>>* Path where the disk is mounted: .1.3.6.1.4.1.2021.9.1.2.1
+>>* Path of the device for the partition: .1.3.6.1.4.1.2021.9.1.3.1
+>>* Total size of the disk/partion (kBytes): .1.3.6.1.4.1.2021.9.1.6.1
+>>* Available space on the disk: .1.3.6.1.4.1.2021.9.1.7.1
+>>* Used space on the disk: .1.3.6.1.4.1.2021.9.1.8.1
+>>* Percentage of space used on disk: .1.3.6.1.4.1.2021.9.1.9.1
+>>* Percentage of inodes used on disk: .1.3.6.1.4.1.2021.9.1.10.1
 
-	[root@node1~]# snmpwalk -v 1 -c public servername .1.3.6.1.4.1.2021.9.1.7.1
-	UCD-SNMP-MIB::dskAvail.1 = INTEGER: 110247880
+>System Uptime: .1.3.6.1.2.1.1.3.0
+>Example Use:
+
+>>	[root@node1~]# snmpwalk -v 1 -c public servername .1.3.6.1.4.1.2021.9.1.7.1
+>>	UCD-SNMP-MIB::dskAvail.1 = INTEGER: 110247880
 
 
 ---
