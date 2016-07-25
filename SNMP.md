@@ -1,10 +1,7 @@
-###SNMP OIDs###
+###SNMP OIDs List###
 (참고 사이트 : http://www.net-snmp.org/docs/mibs/host.html)
 
-Here are some useful OID's on Linux:
-
-Network Interface Statistics
-
+####Network Interface Statistics####
 List NIC names: .1.3.6.1.2.1.2.2.1.2
 Get Bytes IN: .1.3.6.1.2.1.2.2.1.10
 Get Bytes IN for NIC 4: .1.3.6.1.2.1.2.2.1.10.4
