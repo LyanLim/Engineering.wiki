@@ -1,6 +1,6 @@
 ##SNMP OIDs List##
 (참고 사이트 : http://www.net-snmp.org/docs/mibs/host.html)
-a > b
+<a>
 ###Network Interface Statistics###
 List NIC names: .1.3.6.1.2.1.2.2.1.2
 Get Bytes IN: .1.3.6.1.2.1.2.2.1.10
