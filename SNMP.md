@@ -1,4 +1,4 @@
-# #SNMP OIDs List# #
+##SNMP OIDs List##
 (참고 사이트 : http://www.net-snmp.org/docs/mibs/host.html)
 
 ###Network Interface Statistics###
