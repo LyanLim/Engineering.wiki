@@ -27,7 +27,8 @@ CPU times
 * raw nice cpu time: .1.3.6.1.4.1.2021.11.51.0
 ```
 ### Memory Statistics
-* Total Swap Size: .1.3.6.1.4.1.2021.4.3.0
+```
+*Total Swap Size: .1.3.6.1.4.1.2021.4.3.0
 * Available Swap Space: .1.3.6.1.4.1.2021.4.4.0
 * Total RAM in machine: .1.3.6.1.4.1.2021.4.5.0
 * Total RAM used: .1.3.6.1.4.1.2021.4.6.0
@@ -35,7 +36,7 @@ CPU times
 * Total RAM Shared: .1.3.6.1.4.1.2021.4.13.0
 * Total RAM Buffered: .1.3.6.1.4.1.2021.4.14.0
 * Total Cached Memory: .1.3.6.1.4.1.2021.4.15.0
-
+```
 ### Disk Statistics
 Add the following line to snmpd.conf and restart:
 includeAllDisks 10% for all partitions and disks
