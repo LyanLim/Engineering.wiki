@@ -1,5 +1,4 @@
-******# # SNMP OIDs******
-
+==SNMP OIDs==
 (참고 사이트 : http://www.net-snmp.org/docs/mibs/host.html)
 
 Here are some useful OID's on Linux:
