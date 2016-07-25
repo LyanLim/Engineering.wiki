@@ -1,7 +1,7 @@
 ##SNMP OIDs List##
 (참고 사이트 : http://www.net-snmp.org/docs/mibs/host.html)
 
-###Network Interface Statistics###
+###Network Interface Statistics
 * List NIC names: .1.3.6.1.2.1.2.2.1.2
 * Get Bytes IN: .1.3.6.1.2.1.2.2.1.10
 * Get Bytes IN for NIC 4: .1.3.6.1.2.1.2.2.1.10.4
@@ -9,13 +9,13 @@
 * Get Bytes OUT for NIC 4: .1.3.6.1.2.1.2.2.1.16.4
 
 
-###CPU Statistics###
-####Load####
+###CPU Statistics
+####Load
 * 1 minute Load: .1.3.6.1.4.1.2021.10.1.3.1
 * 5 minute Load: .1.3.6.1.4.1.2021.10.1.3.2
 * 15 minute Load: .1.3.6.1.4.1.2021.10.1.3.3
 
-####CPU times####
+####CPU times
 * percentage of user CPU time: .1.3.6.1.4.1.2021.11.9.0
 * raw user cpu time: .1.3.6.1.4.1.2021.11.50.0
 * percentages of system CPU time: .1.3.6.1.4.1.2021.11.10.0
@@ -35,10 +35,8 @@
 * Total Cached Memory: .1.3.6.1.4.1.2021.4.15.0
 
 ### Disk Statistics
-
 Add the following line to snmpd.conf and restart:
 includeAllDisks 10% for all partitions and disks
-
 #### Disk OID's
 * Path where the disk is mounted: .1.3.6.1.4.1.2021.9.1.2.1
 * Path of the device for the partition: .1.3.6.1.4.1.2021.9.1.3.1
@@ -58,13 +56,12 @@ Example Use:
 ---
 
 
-추가
+###추가
 
-Disk Partition Label : .1.3.6.1.2.1.25.3.7.1.2
-Disk Partition Size : .1.3.6.1.2.1.25.3.7.1.4
+* Disk Partition Label : .1.3.6.1.2.1.25.3.7.1.2
+* Disk Partition Size : .1.3.6.1.2.1.25.3.7.1.4
 
-Mount Point : .1.3.6.1.2.1.25.3.8.1.2
-HW Information : .1.3.6.1.2.1.25.3.2.1.3 (RAM 제외)
+* Mount Point : .1.3.6.1.2.1.25.3.8.1.2
+* HW Information : .1.3.6.1.2.1.25.3.2.1.3 (RAM 제외)
 
-
-extend OID 찾기 (name=test) : snmptranslate -On NET-SNMP-EXTEND-MIB::nsExtendOutput1Line.\"test\" 
+* extend OID 찾기 (name=test) : snmptranslate -On NET-SNMP-EXTEND-MIB::nsExtendOutput1Line.\"test\" 
