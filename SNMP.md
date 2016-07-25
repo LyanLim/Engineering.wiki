@@ -1,15 +1,14 @@
-###SNMP OIDs List###
+# #SNMP OIDs List# #
 (참고 사이트 : http://www.net-snmp.org/docs/mibs/host.html)
 
-####Network Interface Statistics####
+###Network Interface Statistics###
 List NIC names: .1.3.6.1.2.1.2.2.1.2
 Get Bytes IN: .1.3.6.1.2.1.2.2.1.10
 Get Bytes IN for NIC 4: .1.3.6.1.2.1.2.2.1.10.4
 Get Bytes OUT: .1.3.6.1.2.1.2.2.1.16
 Get Bytes OUT for NIC 4: .1.3.6.1.2.1.2.2.1.16.4
 
-CPU Statistics
-
+###CPU Statistics###
 Load
 1 minute Load: .1.3.6.1.4.1.2021.10.1.3.1
 5 minute Load: .1.3.6.1.4.1.2021.10.1.3.2
@@ -59,7 +58,7 @@ Example Use:
 	UCD-SNMP-MIB::dskAvail.1 = INTEGER: 110247880
 
 
-===============================================================
+---
 
 
 추가
